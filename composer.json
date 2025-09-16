@@ -1,0 +1,14 @@
+{
+    "name": "jules/php-bootstrap5",
+    "description": "A PHP library for generating Bootstrap 5 components.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "PhpBootstrap5\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    }
+}
